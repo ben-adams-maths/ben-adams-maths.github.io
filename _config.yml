@@ -42,9 +42,9 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : Ben Adams
+  name   : "Ben Adams"
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : Mathematical biology
+  bio    : "Mathematical biology"
   links:
     - label: "Website"
       icon: "fas fa-fw fa-link"
