@@ -43,7 +43,7 @@ plugins:
 
 author:
   name   : "Ben Adams"
-  avatar : "/assets/images/bio-photo.jpg"
+  avatar : "/assets/images/ben_adams_2023.jpg"
   bio    : "Mathematical biology"
   links:
     - label: "Website"
