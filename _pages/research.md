@@ -4,7 +4,6 @@ title: "Research"
 permalink: /research/
 layout: single
 author_profile: true
-classes: wide
 ---
 
 As a mathematical biologist I am interested in mathematics
