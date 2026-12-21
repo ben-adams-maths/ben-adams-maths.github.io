@@ -5,7 +5,7 @@ url: "https://ben-adams-maths.github.io"
 baseurl: ""
 minimal_mistakes_skin: "air"
 search: true
-logo: "/assets/images/UoBath_Logo_2026_Landscape_White_RGB-1.png"
+logo: "/assets/images/UoBath_Logo_2026_Landscape_Brown_RGB-1.png"
 
 # Build settings
 markdown: kramdown
