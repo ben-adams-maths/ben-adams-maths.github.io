@@ -28,6 +28,16 @@ html {
   margin-bottom: 0.9em;
 }
 
+@include breakpoint($large) {
+  .author__avatar img {
+    width: 180px;
+    max-width: 100%;
+    border-radius: 8px;
+    padding: 0;
+    border: none;
+  }
+}
+
 .page__title {
   font-size: 1.8em;
 }
