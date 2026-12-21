@@ -5,18 +5,18 @@
 @import "minimal-mistakes";
 
 html {
-  font-size: 16px;
+  font-size: 13.6px;
 
   @include breakpoint($medium) {
-    font-size: 17px;
+    font-size: 14.45px;
   }
 
   @include breakpoint($large) {
-    font-size: 17px;
+    font-size: 14.45px;
   }
 
   @include breakpoint($x-large) {
-    font-size: 17px;
+    font-size: 14.45px;
   }
 }
 
