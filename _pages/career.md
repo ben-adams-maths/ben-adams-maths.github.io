@@ -1,4 +1,3 @@
-
 ---
 title: "Career"
 permalink: /career/
